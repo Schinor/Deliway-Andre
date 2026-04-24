@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deliway - Delivery de comida nunca foi tão fácil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="assets/DELIWAY.png" alt="Logo Deliway">
+        <nav aria-label="Navegação Principal">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre a deliway</a></li>
+                <li><a href="#restaurantes">Todos os restaurantes</a></li>
+            </ul>
+        </nav>
+        <a href="#login" role="button">Entrar</a>
+    </header>
+
+    <main>
+        <section aria-labelledby="titulo-principal">
+            <div>
+                <h1 id="titulo-principal">Delivery de comida nunca foi tão fácil.</h1>
+                <p>Descubra restaurantes perto de você</p>
+                
+                <form action="/buscar" method="GET">
+                    <label for="busca-local">Bairro ou cidade</label>
+                    <input type="text" id="busca-local" name="local" placeholder="Bairro ou cidade" required>
+                    <button type="submit">buscar restaurante</button>
+                </form>
+                
+                <p><a href="#parceiro">Possui um restaurante? Venha para a Deliway</a></p>
+            </div>
+            <img src="assets/deliway_pratos_jpg.jpg" alt="Vários pratos de comida atrativos">
+        </section>
+
+        <section aria-labelledby="titulo-sobre">
+            <h2 id="titulo-sobre">Somos deliway</h2>
+            <p>Nascemos para simplificar a experiência de quem pede e para reduzir os custos de quem oferece.</p>
+            <img src="assets/deliway_cliente_feliz.jpg" alt="Cliente sorrindo enquanto usa o aplicativo no celular">
+        </section>
+
+        <section aria-labelledby="titulo-vantagens">
+            <h2 id="titulo-vantagens">Delivery amigável para clientes e restaurantes</h2>
+            
+            <div class="articles-wrapper">
+                <article>
+                    <h3>Para clientes</h3>
+                    <p>Se você ama receber os pratos dos seus restaurantes favoritos no conforto da sua casa, sem ter dificuldades em fazer o pedido e realizar o pagamento, pedir pelo Deliway é o que você precisa.</p>
+                    <a href="#pedir-agora">Se você quer receber uma refeição na sua casa agora mesmo, clique aqui</a>
+                    <img src="assets/deliway_entregador_entrega.jpg" alt="Entregador repassando o pedido em um saco de papel">
+                </article>
+
+                <article>
+                    <h3>Para restaurantes</h3>
+                    <p>Você já deve saber que oferecer delivery dos seus produtos faz com que você aumente suas vendas e continue sendo a primeira escolha do seu cliente dentro do conforto da casa dele. Com a Deliway, as taxas para começar sua operação de delivery são mais baixas do que as outras plataformas.</p>
+                    <p>Se você é dono de um restaurante e quer passar a vender com a Deliway, fale já com a gente!</p>
+                    <a href="#oferecer-delivery" role="button">quero oferecer delivery</a>
+                    <img src="assets/deliway_chef_feliz.jpg" alt="Chef de cozinha sorrindo enquanto prepara um prato">
+                </article>
+            </div>
+        </section>
+
+        <section aria-labelledby="titulo-sistema">
+            <div>
+                <h2 id="titulo-sistema">Nosso sistema</h2>
+                <p>Se você é dono de um restaurante e já oferece delivery, vir para a Deliway é ainda mais fácil. Conseguimos migrar as informações de uma plataforma para a outra, sem que você tenha o retrabalho de cadastrar todos os produtos e preços novamente.</p>
+                <a href="#migrar" role="button">migrar para a Deliway</a>
+            </div>
+            <img src="assets/deliway_cel.jpg" alt="Demonstração do aplicativo Deliway na tela de um celular">
+        </section>
+
+        <section aria-labelledby="titulo-por-que">
+            <div>
+                <h2 id="titulo-por-que">Por que Deliway?</h2>
+                <blockquote>
+                    <p>Criamos a Deliway com a intenção de apoiar donos de restaurantes e bares a aumentar o número de pedidos por delivery, com uma taxa mais barata e confortável ao mercado, e fazer com que seus clientes tenham uma experiência simples e fácil ao fazer o pedido.</p>
+                    <footer>
+                        <cite>Marcio Gabriel Schinor Mazega, CEO da Deliway</cite>
+                    </footer>
+                </blockquote>
+            </div>
+            <img src="assets/deliway_CEO.jpg" alt="Foto do CEO da Deliway de braços cruzados">
+        </section>
+
+        <section aria-labelledby="titulo-equipe">
+            <h2 id="titulo-equipe">Trabalhando pra você</h2>
+            <p>Somos a Deliway</p>
+            <div>
+                <img src="assets/deliway_entregador.jpg" alt="Entregador da Deliway de moto com mochila térmica">
+                <img src="assets/deliway_desenvolvedores.jpg" alt="Equipe de desenvolvedores e atendimento trabalhando no escritório">
+                <img src="assets/deliway_membro.jpg" alt="Membro da equipe Deliway sorrindo para a câmera">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="assets/DELIWAY.png" alt="Logo Deliway">
+        <nav aria-label="Links do rodapé">
+            <ul>
+                <li><a href="#sobre">Sobre a Deliway</a></li>
+                <li><a href="#contato">Fale conosco</a></li>
+                <li><a href="#termos">Termos de uso</a></li>
+                <li><a href="#privacidade">Política de privacidade</a></li>
+            </ul>
+        </nav>
+        <p>&copy; 2023 Deliway. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
